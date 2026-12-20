@@ -11,7 +11,7 @@ keywords = [
     "icarus", "block-erupter", "avr32", "hardware", "cryptography",
 ]
 requires-python = ">=3.10"
-license = "MIT"
+license = "Apache-2.0"
 dependencies = [
     "pyserial",
     "pyserial-asyncio",

@@ -422,6 +422,6 @@ lecture material.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The published results dataset
+Apache-2.0 — see [LICENSE](LICENSE). Copyright 2026 Brian Sheppard. The published results dataset
 ([huggingface.co/datasets/bshepp/round-reduced-sha256-learnability](https://huggingface.co/datasets/bshepp/round-reduced-sha256-learnability))
-is MIT as well.
+is CC BY 4.0.

@@ -1,5 +1,5 @@
 ---
-license: mit
+license: cc-by-4.0
 language:
   - en
 pretty_name: "BFL Jalapeño: Two-Unit Characterization & a Serial-Number Production Census"
@@ -52,7 +52,7 @@ cryptographic claim. It exists because this data exists nowhere else.
 ## Dataset description
 
 Distilled, verified evidence from the [`bfl-asic`](https://github.com/bshepp/bfl-asic)
-toolkit (MIT). Four small tables:
+toolkit (Apache-2.0). Four small tables:
 
 | Config | Rows | What it holds |
 |---|---|---|
@@ -165,4 +165,4 @@ The four Parquet rebuild from the bundled `source/` JSON with no external data.
 
 ## License
 
-MIT — see the [`bfl-asic` repository](https://github.com/bshepp/bfl-asic/blob/master/LICENSE).
+The dataset is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code that produced it is Apache-2.0; see the [`bfl-asic` repository](https://github.com/bshepp/bfl-asic/blob/master/LICENSE).

@@ -1,5 +1,5 @@
 ---
-license: mit
+license: cc-by-4.0
 task_categories:
   - tabular-classification
 tags:
@@ -279,7 +279,7 @@ are hosted. The results above were produced by the `bfl-asic` toolkit's
 TinyCNN/linear-probe distinguishers, a controls-gated harness), run on
 Hugging Face Jobs (`cpu-xl`, ~16 CPU-hours total).
 
-**Source code:** [github.com/bshepp/bfl-asic](https://github.com/bshepp/bfl-asic) (MIT) — the `bfl_asic/ml/` subsystem and `dataset/build_dataset.py`.
+**Source code:** [github.com/bshepp/bfl-asic](https://github.com/bshepp/bfl-asic) (Apache-2.0) — the `bfl_asic/ml/` subsystem and `dataset/build_dataset.py`.
 
 ```bash
 git clone https://github.com/bshepp/bfl-asic
@@ -340,4 +340,4 @@ honest record of the false positive that the control corrected.
 
 ## License
 
-MIT — see the [`bfl-asic` repository](https://github.com/bshepp/bfl-asic/blob/master/LICENSE).
+The dataset is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code that produced it is Apache-2.0; see the [`bfl-asic` repository](https://github.com/bshepp/bfl-asic/blob/master/LICENSE).
