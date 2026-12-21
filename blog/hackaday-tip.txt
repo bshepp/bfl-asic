@@ -28,7 +28,7 @@ characterized the silicon. A few things the Hackaday crowd might like:
 - I also built one small new instrument: a dead-core detector that spots
   dead engines as cold bands in the winning-nonce histogram.
 
-Code (MIT), the characterization data, and the full writeup:
+Code (Apache-2.0), the characterization data, and the full writeup:
 https://github.com/bshepp/bfl-asic
 
 Happy to answer questions.

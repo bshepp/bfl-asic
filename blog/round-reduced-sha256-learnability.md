@@ -63,7 +63,7 @@ None of these findings is a breakthrough, and that is fine. The value is in the 
 ## Artifacts and reproduction
 
 - **Dataset:** [`bshepp/round-reduced-sha256-learnability`](https://huggingface.co/datasets/bshepp/round-reduced-sha256-learnability): the learnability sweep, the bounded null, the validated dynamics negative, and a feature-robustness check, with the controls carried on every row.
-- **Code (MIT):** [`github.com/bshepp/bfl-asic`](https://github.com/bshepp/bfl-asic): the full toolkit. `pip install -e ".[ml]"`, then regenerate any result from its seed; the harness is deterministic.
+- **Code (Apache-2.0):** [`github.com/bshepp/bfl-asic`](https://github.com/bshepp/bfl-asic): the full toolkit. `pip install -e ".[ml]"`, then regenerate any result from its seed; the harness is deterministic.
 
 ## Close
 
